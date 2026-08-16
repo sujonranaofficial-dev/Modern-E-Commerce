@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Logo</a>
+            <form class="d-flex mx-auto w-50">
+                <input class="form-control me-2" type="search" placeholder="Search...">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            <div class="d-flex align-items-center">
+                <ul class="navbar-nav me-3">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="#" class="btn btn-outline-dark position-relative">
+                    Cart
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://picsum.photos/1900/500?random=1" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1900/500?random=2" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1900/500?random=3" class="d-block w-100" alt="...">
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Featured Categories</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-light border rounded">Category 1</div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-light border rounded">Category 2</div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-light border rounded">Category 3</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Popular Products</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=4" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 1</a></h5>
+                        <p class="card-text">$99.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=5" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 2</a></h5>
+                        <p class="card-text">$149.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=6" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 3</a></h5>
+                        <p class="card-text">$199.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=7" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 4</a></h5>
+                        <p class="card-text">$49.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=8" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 5</a></h5>
+                        <p class="card-text">$89.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://picsum.photos/300/200?random=9" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"><a href="product-detail.html" class="text-decoration-none text-dark">Product 6</a></h5>
+                        <p class="card-text">$129.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-light py-5 text-center">
+        <div class="container">
+            <h3>Newsletter Signup</h3>
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-6">
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="Enter your email">
+                        <button class="btn btn-dark" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-3 text-center">
+        <div class="container">
+            <p class="mb-0">Contact Info | Quick Links | Social Media | <span id="datetime"></span></p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn btn-primary position-fixed bottom-0 end-0 m-3" style="display: none;">Top</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
